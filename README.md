@@ -1,4 +1,4 @@
-<h1 align="center">🌱 BioAmazon IA</h1>
+<h1 align="center">🌱 BioScan AI</h1>
 
 <p align="center">
 <strong>A jornada digital do açaí, do ribeirinho ao QR Code.</strong><br>
@@ -6,7 +6,7 @@ O produtor fala, o Gemma extrai a ficha técnica estruturada e escreve a narrati
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🏆_Projeto_vencedor_de_hackathon-05DF48?style=for-the-badge&logoColor=white&labelColor=080F0C" alt="Hackathon">
+  <img src="https://img.shields.io/badge/🏆_Vencedor_Green_AI_%26_Edge-05DF48?style=for-the-badge&logoColor=white&labelColor=080F0C" alt="Hackathon">
 </p>
 
 <p align="center">

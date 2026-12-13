@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-BioAmazon IA is a hackathon MVP for an **offline-first, edge-AI** digital journey for
+BioScan AI is a hackathon MVP for an **offline-first, edge-AI** digital journey for
 extractivist products (açaí, to start). A producer speaks (+ optionally photographs the
 product), **Gemma** extracts a structured spec sheet ("ficha técnica"), an operator confirms
 (and can correct) the facts, Gemma generates a marketing narrative from only the confirmed

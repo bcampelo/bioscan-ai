@@ -1,6 +1,6 @@
 {
-  "name": "BioAmazon IA",
-  "short_name": "BioAmazon",
+  "name": "BioScan AI",
+  "short_name": "BioScan",
   "description": "Jornada digital do açaí — Gemma no dispositivo, offline-first",
   "start_url": "./index.html",
   "display": "standalone",
